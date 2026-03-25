@@ -1,0 +1,587 @@
+body {
+    font-family: Arial;
+    background: radial-gradient(circle at center, #0f172a, black);
+    color: white;
+    text-align: center;
+    padding-top: 80px;  /* for navbar */
+    margin: 0;
+}
+
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    color: #7cd4fa;
+    margin-top:5px;
+}
+.project-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    padding: 20px;
+    width: 300px;
+    border:1px solid rgb(20, 56, 120)
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.card h3 {
+    color: #38bdf8;
+}
+.buttons {
+    margin-top: 20px;
+}
+
+.buttons a {
+    text-decoration: none;
+    color: white;
+    background: #38bdf8;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 8px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.buttons a:hover {
+    background: #0ea5e9;
+}
+body {
+    scroll-behavior: smooth;
+}
+.card img {
+    width: 80%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+footer {
+    margin-top: 50px;
+    color: #94a3b8;
+}
+body {
+    opacity: 0;
+    animation: fadeIn 1.2s ease-in forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+.buttons a:hover {
+    transform: scale(1.1);
+}
+html {
+    scroll-behavior: smooth;
+}
+#typing {
+    color: #38bdf8;
+    font-weight: bold;
+}
+#typing::after {
+    content: "|";
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 50%, 100% { opacity: 1; }
+    25%, 75% { opacity: 0; }
+}
+#typing {
+    color: #38bdf8;
+    margin-left: 10px;
+}
+h2 {
+    color: #38bdf8;
+    margin-top: 10px;
+}
+h1 {
+    margin-bottom: 5px;
+    text-shadow: 0 0 10px rgba(56, 189, 248, 0.7);
+}
+.bg-shapes {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.bg-shapes::before, .bg-shapes::after {
+    content: "";
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: rgba(56, 189, 248, 0.2);
+    border-radius: 50%;
+    animation: float 10s infinite ease-in-out;
+}
+
+.bg-shapes::after {
+    left: 70%;
+    top: 60%;
+    animation-delay: 3s;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-50px); }
+}
+.stars {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: black;
+    z-index: -1;
+
+    background-image:
+        radial-gradient(2px 2px at 20px 30px, white, transparent),
+        radial-gradient(2px 2px at 200px 150px, white, transparent),
+        radial-gradient(2px 2px at 400px 80px, white, transparent),
+        radial-gradient(2px 2px at 600px 200px, white, transparent),
+        radial-gradient(2px 2px at 800px 120px, white, transparent),
+        radial-gradient(2px 2px at 1000px 300px, white, transparent),
+        radial-gradient(2px 2px at 1200px 180px, white, transparent),
+        radial-gradient(2px 2px at 1400px 250px, white, transparent),
+        radial-gradient(2px 2px at 300px 400px, white, transparent),
+        radial-gradient(2px 2px at 500px 600px, white, transparent),
+        radial-gradient(2px 2px at 20px 30px, white, transparent),
+        radial-gradient(2px 2px at 200px 150px, white, transparent),
+        radial-gradient(2px 2px at 20px 30px, white, transparent),
+        radial-gradient(2px 2px at 200px 150px, white, transparent),
+        radial-gradient(2px 2px at 400px 80px, white, transparent),
+        radial-gradient(2px 2px at 600px 200px, white, transparent),
+        radial-gradient(2px 2px at 800px 120px, white, transparent),
+        radial-gradient(2px 2px at 1000px 300px, white, transparent),
+        radial-gradient(2px 2px at 1200px 180px, white, transparent),
+        radial-gradient(2px 2px at 1400px 250px, white, transparent),
+        radial-gradient(2px 2px at 300px 400px, white, transparent),
+        radial-gradient(2px 2px at 500px 600px, white, transparent),
+        radial-gradient(2px 2px at 20px 30px, white, transparent),
+        radial-gradient(2px 2px at 200px 150px, white, transparent),
+        radial-gradient(2px 2px at 20px 30px, white, transparent),
+        radial-gradient(2px 2px at 200px 150px, white, transparent),
+        radial-gradient(2px 2px at 400px 80px, white, transparent),
+        radial-gradient(2px 2px at 600px 200px, white, transparent),
+        radial-gradient(2px 2px at 800px 120px, white, transparent),
+        radial-gradient(2px 2px at 1000px 300px, white, transparent),
+        radial-gradient(2px 2px at 1200px 180px, white, transparent),
+        radial-gradient(2px 2px at 1400px 250px, white, transparent),
+        radial-gradient(2px 2px at 300px 400px, white, transparent),
+        radial-gradient(2px 2px at 500px 600px, white, transparent),
+        radial-gradient(2px 2px at 20px 30px, white, transparent),
+        radial-gradient(2px 2px at 200px 150px, white, transparent),
+        radial-gradient(2px 2px at 20px 30px, white, transparent),
+        radial-gradient(2px 2px at 200px 150px, white, transparent),
+        radial-gradient(2px 2px at 400px 80px, white, transparent),
+        radial-gradient(2px 2px at 600px 200px, white, transparent),
+        radial-gradient(2px 2px at 800px 120px, white, transparent),
+        radial-gradient(2px 2px at 1000px 300px, white, transparent),
+        radial-gradient(2px 2px at 1200px 180px, white, transparent),
+        radial-gradient(2px 2px at 1400px 250px, white, transparent),
+        radial-gradient(2px 2px at 300px 400px, white, transparent),
+        radial-gradient(2px 2px at 500px 600px, white, transparent),
+        radial-gradient(2px 2px at 20px 30px, white, transparent),
+        radial-gradient(2px 2px at 200px 150px, white, transparent);
+
+    animation: twinkle 4s infinite ease-in-out;
+}
+
+.stars::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+
+    background-image:
+        radial-gradient(1px 1px at 50px 100px, white, transparent),
+        radial-gradient(1px 1px at 300px 200px, white, transparent),
+        radial-gradient(1px 1px at 700px 150px, white, transparent),
+        radial-gradient(1px 1px at 1100px 250px, white, transparent),
+        radial-gradient(1px 1px at 50px 100px, white, transparent),
+        radial-gradient(1px 1px at 300px 200px, white, transparent),
+        radial-gradient(1px 1px at 700px 150px, white, transparent),
+        radial-gradient(1px 1px at 1100px 250px, white, transparent),
+        radial-gradient(1px 1px at 50px 100px, white, transparent),
+        radial-gradient(1px 1px at 300px 200px, white, transparent),
+        radial-gradient(1px 1px at 700px 150px, white, transparent),
+        radial-gradient(1px 1px at 1100px 250px, white, transparent);
+
+    animation: twinkle 6s infinite ease-in-out;
+}
+@keyframes twinkle {
+    0%, 100% { opacity: 0.6; }
+    50% { opacity: 1; }
+}
+body {
+    background: radial-gradient(circle at center, #0f172a, black);
+}
+   section {
+    max-width: 900px;
+    margin: auto;
+    margin-bottom: 30px;   /* 👈 reduce from 60 */
+}
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;   /* 👈 controls spacing cleanly */
+    margin-top: 10px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 600;
+    margin: 0;
+    text-shadow: 0 0 10px #38bdf8, 0 0 20px #38bdf8;
+
+}
+
+.hero h2 {
+    font-size: 28px;
+    color: #38bdf8;
+    margin: 0;
+}
+
+.subtitle {
+    font-size: 16px;
+    font-weight: 300;
+    color: #94a3b8;
+    margin: 0;
+}
+img {
+    border-radius: 50%;
+    margin-top:15px;
+    border: 3px solid #e2ecf0;
+}
+@media (max-width: 600px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    .card {
+        width: 90%;
+    }
+}
+.card {
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
+}
+.subtitle {
+    margin-top:20px;
+}
+.subtitle {
+    font-size: 16px;
+    font-weight: 300;   /* light elegant */
+    color: #94a3b8;
+    letter-spacing: 0.5px;
+}
+.met1 {
+    margin-top: 0px;
+}
+.met button{
+    padding: 16px;
+     border: 3px solid #97dbf6;
+     border-radius:7px;
+     font-size: 15px;
+    font-weight: bold;   /* light elegant */
+    color: #1b3354;
+    letter-spacing: 0.8px;
+}
+.proj h2{
+    margin-top: 25px;
+}
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 15px 60px;
+    z-index: 1000;
+}
+
+.nav-left {
+    display: flex;
+    flex-direction: column;   /* 👈 STACK EVERYTHING */
+}
+.nav-left span {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.nav-right {
+    margin-left: auto;   /* pushes it away from left */
+    margin-right: 100px; /* 👈 brings it away from extreme right */
+    display: flex;
+    gap: 30px;
+}
+
+.nav-right a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-right a:hover {
+    color: #38bdf8;
+}
+body {
+    padding-top: 80px;
+}
+.hero img {
+    width: 250px;
+    border-radius: 50%;
+    margin: 10px auto;
+    display: block;
+    border: 3px solid #e2ecf0;
+}
+.nav-left img {
+    width: 40px;
+    height: 50px;
+    border-radius: 50%;
+}
+.nav-right a {
+    position: relative;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* underline animation */
+.nav-right a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #38bdf8;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+.nav-right a:hover::after {
+    width: 100%;
+}
+.hero img {
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+section {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 1s forwards;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.nav-icons {
+    display: flex;
+    gap: 12px;
+    margin-top: 18px;
+    margin-left: 2px; /* 👈 aligns under text (important) */
+}
+
+.nav-icons a {
+    color: #cbd5e1;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-icons a:hover {
+    color: #38bdf8;
+    transform: scale(1.1);
+}
+.nav-text {
+    display: flex;
+    flex-direction: column;  /* 👈 THIS makes it go below */
+    justify-content: center;
+}
+.name {
+    font-weight: 600;
+    font-size: 18px;
+}
+.top-row {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    margin-top: 5px;
+}
+.top-row img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.about-box {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    color: #e2e8f0;
+    line-height: 1.8;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+     background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    border:1px solid rgb(20, 56, 120);
+     display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.about-box:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+.about-box {
+    transition: all 0.3s ease;
+}
+.about-box:hover {
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
+}
+.card2 h3{
+    font-size:23px;
+}
+.card2 {
+    width: 500px;      /* increase width */
+    min-height: 100px; /* increase height */
+    padding: 30px;
+}
+.card2 p{
+    color: #8091a2;
+}
+.card2 li {
+    text-align: left;
+    line-height: 1.6;
+}
+
+.card2 ul {
+    padding-left: 20px;
+}
+/* EDUCATION CARD */
+.edu-card {
+    width: 800px;
+    max-width: 90%;
+    padding: 30px;
+    text-align: left;
+}
+
+.edu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.edu-item:last-child {
+    border-bottom: none;
+}
+
+.edu-left {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.edu-left i {
+    font-size: 18px;
+    color: #38bdf8;
+    margin-top: 5px;
+}
+
+.edu-left h3 {
+    margin: 0;
+    font-size: 16px;
+    color: white;
+}
+
+.edu-left p {
+    margin: 6px 0 0;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.edu-year {
+    color: #94a3b8;
+    font-size: 12px;
+    white-space: nowrap;
+}
+.edu-item:hover {
+    transform: translateX(5px);
+    transition: 0.3s;
+}
+@media (max-width: 768px) {
+    .edu-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .edu-year {
+        margin-left: 38px;
+    }
+
+    .edu-left h3 {
+        font-size: 20px;
+    }
+
+    .edu-left p {
+        font-size: 16px;
+    }
+}
+.card strong{
+    color:  #94a3b8;
+    font-weight: bold;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 100px;
+}
+.card5 h3{
+    font-size:23px ;
+}
+.date-line {
+    display: block;
+    margin-top: 6px;
+    font-size: 12px;   /* optional */
+    color: #505f7d;    /* optional softer color */
+}
